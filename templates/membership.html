@@ -1,0 +1,11 @@
+{% extends 'base.html' %}{% block content %}
+<div class="container"><h1 style="text-align:center">Membership Plans</h1>
+<p style="text-align:center">Choose a plan that fits your reading journey. No hidden charges.</p>
+<div class="cards">
+{% for plan in plans %}
+<div class="card {% if plan.name=='Standard' %}popular{% endif %}">
+<h3>{{ plan.name }}</h3><div class="price">{{ plan.price }}</div>
+<ul>{% for f in plan.features %}<li>✓ {{ f }}</li>{% endfor %}</ul>
+<a href="#" class="btn">Join Now</a></div>
+{% endfor %}
+</div></div>{% endblock %}
