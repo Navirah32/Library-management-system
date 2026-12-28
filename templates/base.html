@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head>
+<title>BookHaven Library</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head><body>
+<nav><div class="logo">BookHaven LIBRARY</div><div>
+<a href="/">Home</a><a href="/about">About Us</a>
+<a href="/membership">Membership</a>
+</div></nav>
+{% block content %}{% endblock %}
+<footer>© 2026 BookHaven Library | AICT (SE-112L) - SSUET</footer>
+</body></html>
